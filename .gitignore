@@ -1,0 +1,25 @@
+# Binaries and build artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/netscope
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.html
+test_*.json
+test_*.csv
+test_*.txt
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
